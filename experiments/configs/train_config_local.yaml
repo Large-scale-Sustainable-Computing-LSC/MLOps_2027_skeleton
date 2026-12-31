@@ -1,0 +1,22 @@
+# Local / CPU-friendly fallback config (no Snellius / no Slurm)
+# Smaller batch size, num_workers=0, and fewer epochs so runs finish quickly on laptops.
+experiment_name: "amazon_mlp_local_fallback"
+seed: 42
+
+data:
+  dataset_type: "amazon_products"
+  data_path: "./data/amazon_products"
+  input_shape: [3, 96, 96]
+  batch_size: 16
+  num_workers: 0
+  filter_data: false
+
+model:
+  hidden_units: [64, 32]
+  dropout_rate: 0.2
+  num_classes: 2
+
+training:
+  epochs: 3
+  learning_rate: 0.001
+  save_dir: "./experiments/results"
