@@ -9,7 +9,7 @@ set -euo pipefail
 #   ./scripts/run_benchmark_local.sh --script path/to/benchmark.py --model-size small
 #   BATCH_SIZES="8 16 32" ./scripts/run_benchmark_local.sh
 
-SCRIPT_PATH="${SCRIPT_PATH:-experiments/benchmarking/benchmark.py}"
+SCRIPT_PATH="${SCRIPT_PATH:-experiments/benchmark.py}"
 MODEL_SIZE="${MODEL_SIZE:-small}"
 BATCH_SIZES="${BATCH_SIZES:-8 16 32 64}"
 NUM_WORKERS="${NUM_WORKERS:-0}"

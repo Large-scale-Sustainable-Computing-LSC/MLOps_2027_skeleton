@@ -10,5 +10,5 @@ matplotlib
 seaborn
 pandas
 pytest
-ruff
+ruff==0.1.14
 pre-commit

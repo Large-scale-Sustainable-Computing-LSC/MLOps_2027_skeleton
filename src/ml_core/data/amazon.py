@@ -1,8 +1,8 @@
 from pathlib import Path
 from typing import Callable, Optional, Tuple
 
-import h5py
-import numpy as np
+import h5py  # noqa: F401
+import numpy as np  # noqa: F401
 import torch
 from torch.utils.data import Dataset
 

@@ -2,9 +2,9 @@ from pathlib import Path
 from typing import Dict, Tuple
 
 from torch.utils.data import DataLoader
-from torchvision import transforms
+from torchvision import transforms  # noqa: F401
 
-from .amazon import AmazonDataset
+from .amazon import AmazonDataset  # noqa: F401
 
 
 def get_dataloaders(config: Dict) -> Tuple[DataLoader, DataLoader]:
@@ -13,7 +13,7 @@ def get_dataloaders(config: Dict) -> Tuple[DataLoader, DataLoader]:
     using pre-split H5 files.
     """
     data_cfg = config["data"]
-    base_path = Path(data_cfg["data_path"])
+    base_path = Path(data_cfg["data_path"])  # noqa: F841
 
     # TODO: Define Transforms
     # train_transform = ...
